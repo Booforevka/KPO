@@ -1,0 +1,24 @@
+﻿Сборка начата 17.11.2025 17:41:40.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_asm2\SE_asm2\SE_asm2.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\SE_asm2.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\SE_asm2.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling SE_asm2.asm...
+         cmd.exe /C "C:\Users\Pudding\AppData\Local\Temp\tmpb26bd54fb85945d9abc6d29da1378079.cmd"
+         ml.exe /c /nologo /Zi /Fo"Debug\SE_asm2.obj" /Fl"Debug\\" /W3 /errorReport:prompt  /TaSE_asm2.asm
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\SE_asm2\Debug\SE_asm2.exe" /INCREMENTAL /ILK:"Debug\SE_asm2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\SE_asm2\Debug\SE_asm2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\SE_asm2\Debug\SE_asm2.lib" /MACHINE:X86 Debug\SE_asm2.obj
+         SE_asm2.vcxproj -> D:\Уник\Лабы\Лабы КПО\SE_asm2\Debug\SE_asm2.exe
+       FinalizeBuildStatus:
+         Файл "Debug\SE_asm2.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\SE_asm2.tlog\SE_asm2.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_asm2\SE_asm2\SE_asm2.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:02.89

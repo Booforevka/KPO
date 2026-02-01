@@ -1,0 +1,512 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\GRB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\GRB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\FST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\FST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\MFST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\MFST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lexer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Lexer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lab20.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Lab20.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\NAI-2025\\Debug\\in.txt.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\LT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\LT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\LT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\LT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\IT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\IT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Parm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Parm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Out.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Out.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lexer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Lexer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Error.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Error.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\In.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\In.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\GRB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\GRB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\In.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\In.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Polish.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Polish.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Parm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Parm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Out.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Out.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\MFST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\MFST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\FST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\FST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Polish.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{35A1D931-A5DB-4099-9776-413E5DE2BBD9}|Lab20\\Lab20.vcxproj|solutionrelative:Lab20\\Polish.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Pudding\\Downloads\\IT (1).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Pudding\\Downloads\\LexemaAnalysis.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Pudding\\Downloads\\PolishNotation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Pudding\\Downloads\\SE_Lab20.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IT.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\IT.h",
+              "RelativeDocumentMoniker": "Lab20\\IT.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\IT.h",
+              "RelativeToolTip": "Lab20\\IT.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T10:35:38.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lexer.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lexer.cpp",
+              "RelativeDocumentMoniker": "Lab20\\Lexer.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lexer.cpp",
+              "RelativeToolTip": "Lab20\\Lexer.cpp",
+              "ViewState": "AgIAAOQBAAAAAAAAAAAqwCIBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:19:17.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LT.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\LT.cpp",
+              "RelativeDocumentMoniker": "Lab20\\LT.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\LT.cpp",
+              "RelativeToolTip": "Lab20\\LT.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAvwC8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:58:57.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MFST.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\MFST.cpp",
+              "RelativeDocumentMoniker": "Lab20\\MFST.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\MFST.cpp",
+              "RelativeToolTip": "Lab20\\MFST.cpp",
+              "ViewState": "AgIAANMAAAAAAAAAAAAowAQBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-08T14:09:49.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Lab20.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lab20.cpp",
+              "RelativeDocumentMoniker": "Lab20\\Lab20.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lab20.cpp",
+              "RelativeToolTip": "Lab20\\Lab20.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:02:30.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GRB.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\GRB.cpp",
+              "RelativeDocumentMoniker": "Lab20\\GRB.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\GRB.cpp",
+              "RelativeToolTip": "Lab20\\GRB.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T11:45:53.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "in.txt.asm",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\NAI-2025\\Debug\\in.txt.asm",
+              "RelativeDocumentMoniker": "..\\NAI-2025\\Debug\\in.txt.asm",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\NAI-2025\\Debug\\in.txt.asm",
+              "RelativeToolTip": "..\\NAI-2025\\Debug\\in.txt.asm",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-10T12:37:24.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Lexer.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lexer.h",
+              "RelativeDocumentMoniker": "Lab20\\Lexer.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Lexer.h",
+              "RelativeToolTip": "Lab20\\Lexer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T10:35:19.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LT.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\LT.h",
+              "RelativeDocumentMoniker": "Lab20\\LT.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\LT.h",
+              "RelativeToolTip": "Lab20\\LT.h",
+              "ViewState": "AgIAABYAAAAAAAAAAAAvwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T10:20:41.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Error.cpp",
+              "RelativeDocumentMoniker": "Lab20\\Error.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Error.cpp",
+              "RelativeToolTip": "Lab20\\Error.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwCwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-08T11:45:39.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "In.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\In.h",
+              "RelativeDocumentMoniker": "Lab20\\In.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\In.h",
+              "RelativeToolTip": "Lab20\\In.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T10:35:37.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IT.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\IT.cpp",
+              "RelativeDocumentMoniker": "Lab20\\IT.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\IT.cpp",
+              "RelativeToolTip": "Lab20\\IT.cpp",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:35:34.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "In.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\In.cpp",
+              "RelativeDocumentMoniker": "Lab20\\In.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\In.cpp",
+              "RelativeToolTip": "Lab20\\In.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:35:34.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "stdafx.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\stdafx.h",
+              "RelativeDocumentMoniker": "Lab20\\stdafx.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\stdafx.h",
+              "RelativeToolTip": "Lab20\\stdafx.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T10:28:39.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FST.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\FST.cpp",
+              "RelativeDocumentMoniker": "Lab20\\FST.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\FST.cpp",
+              "RelativeToolTip": "Lab20\\FST.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T11:45:46.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Log.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Log.cpp",
+              "RelativeDocumentMoniker": "Lab20\\Log.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Log.cpp",
+              "RelativeToolTip": "Lab20\\Log.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-09T20:28:52.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Out.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Out.cpp",
+              "RelativeDocumentMoniker": "Lab20\\Out.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Out.cpp",
+              "RelativeToolTip": "Lab20\\Out.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T11:05:17.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Parm.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Parm.cpp",
+              "RelativeDocumentMoniker": "Lab20\\Parm.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Parm.cpp",
+              "RelativeToolTip": "Lab20\\Parm.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:59:50.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Polish.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Polish.h",
+              "RelativeDocumentMoniker": "Lab20\\Polish.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Polish.h",
+              "RelativeToolTip": "Lab20\\Polish.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T10:44:08.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Polish.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Polish.cpp",
+              "RelativeDocumentMoniker": "Lab20\\Polish.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Polish.cpp",
+              "RelativeToolTip": "Lab20\\Polish.cpp",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAE0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:15:49.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Error.h",
+              "RelativeDocumentMoniker": "Lab20\\Error.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Error.h",
+              "RelativeToolTip": "Lab20\\Error.h",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-08T13:45:16.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FST.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\FST.h",
+              "RelativeDocumentMoniker": "Lab20\\FST.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\FST.h",
+              "RelativeToolTip": "Lab20\\FST.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-08T14:08:21.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GRB.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\GRB.h",
+              "RelativeDocumentMoniker": "Lab20\\GRB.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\GRB.h",
+              "RelativeToolTip": "Lab20\\GRB.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-08T14:08:23.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Log.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Log.h",
+              "RelativeDocumentMoniker": "Lab20\\Log.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Log.h",
+              "RelativeToolTip": "Lab20\\Log.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-08T14:08:38.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MFST.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\MFST.h",
+              "RelativeDocumentMoniker": "Lab20\\MFST.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\MFST.h",
+              "RelativeToolTip": "Lab20\\MFST.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-08T14:08:48.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Out.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Out.h",
+              "RelativeDocumentMoniker": "Lab20\\Out.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Out.h",
+              "RelativeToolTip": "Lab20\\Out.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-08T14:08:49.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Parm.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Parm.h",
+              "RelativeDocumentMoniker": "Lab20\\Parm.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab20\\Lab20\\Parm.h",
+              "RelativeToolTip": "Lab20\\Parm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-08T14:08:50.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IT (1).cpp",
+              "DocumentMoniker": "C:\\Users\\Pudding\\Downloads\\IT (1).cpp",
+              "ToolTip": "C:\\Users\\Pudding\\Downloads\\IT (1).cpp",
+              "ViewState": "AgIAACMBAAAAAAAAAAAAAD8BAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T11:41:19.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LexemaAnalysis.cpp",
+              "DocumentMoniker": "C:\\Users\\Pudding\\Downloads\\LexemaAnalysis.cpp",
+              "ToolTip": "C:\\Users\\Pudding\\Downloads\\LexemaAnalysis.cpp",
+              "ViewState": "AgIAAN0BAAAAAAAAAAAQwPIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:56:40.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PolishNotation.h",
+              "DocumentMoniker": "C:\\Users\\Pudding\\Downloads\\PolishNotation.h",
+              "ToolTip": "C:\\Users\\Pudding\\Downloads\\PolishNotation.h",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-07T10:55:53.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SE_Lab20.cpp",
+              "DocumentMoniker": "C:\\Users\\Pudding\\Downloads\\SE_Lab20.cpp",
+              "ToolTip": "C:\\Users\\Pudding\\Downloads\\SE_Lab20.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-07T10:18:29.203Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

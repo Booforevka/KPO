@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9E81CE1-EF0B-4304-851E-039D861BA584}|SE_asm01b\\SE_asm01b.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01b\\SE_asm01b.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C9E81CE1-EF0B-4304-851E-039D861BA584}|SE_asm01b\\SE_asm01b.vcxproj|solutionrelative:SE_asm01b\\SE_asm01b.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98D85D5B-DE99-4A05-A8EB-43864BF47920}|SE_asm01\\SE_asm01.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01\\SE_asm01.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{98D85D5B-DE99-4A05-A8EB-43864BF47920}|SE_asm01\\SE_asm01.vcxproj|solutionrelative:SE_asm01\\SE_asm01.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73F2B76E-44E2-4058-995D-ABE351FF2F7E}|SE_asm01a\\SE_asm01a.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01a\\SE_asm01a.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{73F2B76E-44E2-4058-995D-ABE351FF2F7E}|SE_asm01a\\SE_asm01a.vcxproj|solutionrelative:SE_asm01a\\SE_asm01a.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5410B0F8-A8C4-4E6A-B9F1-0F7BA98CB325}|SE_asm01c\\SE_asm01c.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01c\\SE_asm01c.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5410B0F8-A8C4-4E6A-B9F1-0F7BA98CB325}|SE_asm01c\\SE_asm01c.vcxproj|solutionrelative:SE_asm01c\\SE_asm01c.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6DF53D-3089-4C37-9450-283F9743425D}|SE_asm01d\\SE_asm01d.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01d\\SE_asm01d.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5B6DF53D-3089-4C37-9450-283F9743425D}|SE_asm01d\\SE_asm01d.vcxproj|solutionrelative:SE_asm01d\\SE_asm01d.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A5D27AF-140C-4DC3-ABCC-961C1DBD29E3}|SE_asm01e\\SE_asm01e.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01e\\SE_asm01e.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8A5D27AF-140C-4DC3-ABCC-961C1DBD29E3}|SE_asm01e\\SE_asm01e.vcxproj|solutionrelative:SE_asm01e\\SE_asm01e.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "masm.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\BuildCustomizations\\masm.targets",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAjwEUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-08T13:32:11.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SE_asm01e.asm",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01e\\SE_asm01e.asm",
+              "RelativeDocumentMoniker": "SE_asm01e\\SE_asm01e.asm",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01e\\SE_asm01e.asm",
+              "RelativeToolTip": "SE_asm01e\\SE_asm01e.asm",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:38:28.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SE_asm01c.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01c\\SE_asm01c.cpp",
+              "RelativeDocumentMoniker": "SE_asm01c\\SE_asm01c.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01c\\SE_asm01c.cpp",
+              "RelativeToolTip": "SE_asm01c\\SE_asm01c.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T14:34:27.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SE_asm01b.asm",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01b\\SE_asm01b.asm",
+              "RelativeDocumentMoniker": "SE_asm01b\\SE_asm01b.asm",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01b\\SE_asm01b.asm",
+              "RelativeToolTip": "SE_asm01b\\SE_asm01b.asm",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:16:30.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SE_asm01a.asm",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01a\\SE_asm01a.asm",
+              "RelativeDocumentMoniker": "SE_asm01a\\SE_asm01a.asm",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01a\\SE_asm01a.asm",
+              "RelativeToolTip": "SE_asm01a\\SE_asm01a.asm",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAADQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:15:30.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SE_asm01d.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01d\\SE_asm01d.cpp",
+              "RelativeDocumentMoniker": "SE_asm01d\\SE_asm01d.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01d\\SE_asm01d.cpp",
+              "RelativeToolTip": "SE_asm01d\\SE_asm01d.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T14:37:04.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SE_asm01.asm",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01\\SE_asm01.asm",
+              "RelativeDocumentMoniker": "SE_asm01\\SE_asm01.asm",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\Lab19\\SE_asm01\\SE_asm01.asm",
+              "RelativeToolTip": "SE_asm01\\SE_asm01.asm",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-01T14:14:28.571Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

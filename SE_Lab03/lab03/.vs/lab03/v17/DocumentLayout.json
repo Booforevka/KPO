@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\DaysInMonth.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\DaysInMonth.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Finddaybyinput.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\Finddaybyinput.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Find.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\Find.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\logic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\logic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findvisokosnyear.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\Findvisokosnyear.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findmonthname.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\Findmonthname.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findday.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\Findday.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findamount.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\Findamount.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Daysinmont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8C6802F-3C2D-466D-A2AC-671D781B4D9F}|lab03\\lab03.vcxproj|solutionrelative:lab03\\Daysinmont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Findamount.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findamount.cpp",
+              "RelativeDocumentMoniker": "lab03\\Findamount.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findamount.cpp",
+              "RelativeToolTip": "lab03\\Findamount.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-17T08:33:42.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Findday.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findday.cpp",
+              "RelativeDocumentMoniker": "lab03\\Findday.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findday.cpp",
+              "RelativeToolTip": "lab03\\Findday.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T19:58:07.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Findvisokosnyear.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findvisokosnyear.cpp",
+              "RelativeDocumentMoniker": "lab03\\Findvisokosnyear.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findvisokosnyear.cpp",
+              "RelativeToolTip": "lab03\\Findvisokosnyear.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T19:51:41.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Daysinmont.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Daysinmont.h",
+              "RelativeDocumentMoniker": "lab03\\Daysinmont.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Daysinmont.h",
+              "RelativeToolTip": "lab03\\Daysinmont.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-09T19:57:55.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DaysInMonth.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\DaysInMonth.cpp",
+              "RelativeDocumentMoniker": "lab03\\DaysInMonth.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\DaysInMonth.cpp",
+              "RelativeToolTip": "lab03\\DaysInMonth.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T19:57:29.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "logic.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\logic.cpp",
+              "RelativeDocumentMoniker": "lab03\\logic.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\logic.cpp",
+              "RelativeToolTip": "lab03\\logic.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-17T08:34:39.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Find.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Find.cpp",
+              "RelativeDocumentMoniker": "lab03\\Find.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Find.cpp",
+              "RelativeToolTip": "lab03\\Find.cpp",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T19:48:51.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Findmonthname.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findmonthname.cpp",
+              "RelativeDocumentMoniker": "lab03\\Findmonthname.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Findmonthname.cpp",
+              "RelativeToolTip": "lab03\\Findmonthname.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T19:48:23.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Finddaybyinput.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Finddaybyinput.cpp",
+              "RelativeDocumentMoniker": "lab03\\Finddaybyinput.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\\u043B\u0430\u0431 3\\lab03\\lab03\\Finddaybyinput.cpp",
+              "RelativeToolTip": "lab03\\Finddaybyinput.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T19:48:04.637Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+﻿Сборка начата 11.12.2025 11:38:14.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\Lab20\Lab20\Lab20.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\Lab20.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\Lab20.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Debug\\" /Fd"Debug\vc143.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt GRB.cpp
+         GRB.cpp
+     1>D:\Уник\Лабы\Лабы КПО\Lab20\Lab20\Lexer.h(13,16): warning C4091: static : пропускается слева от "Lexer::Flags", когда ни одна переменная не объявлена
+         (компиляция исходного файла "GRB.cpp")
+         
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\Lab20\Debug\Lab20.exe" /INCREMENTAL /ILK:"Debug\Lab20.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\Lab20\Debug\Lab20.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\Lab20\Debug\Lab20.lib" /MACHINE:X86 Debug\Error.obj
+         Debug\FST.obj
+         Debug\GRB.obj
+         Debug\In.obj
+         Debug\IT.obj
+         Debug\Lab20.obj
+         Debug\Lexer.obj
+         Debug\Log.obj
+         Debug\LT.obj
+         Debug\MFST.obj
+         Debug\Out.obj
+         Debug\Parm.obj
+         Debug\Polish.obj
+         Lab20.vcxproj -> D:\Уник\Лабы\Лабы КПО\Lab20\Debug\Lab20.exe
+       FinalizeBuildStatus:
+         Файл "Debug\Lab20.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\Lab20.tlog\Lab20.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\Lab20\Lab20\Lab20.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "D:\Уник\Лабы\Лабы КПО\Lab20\Lab20\Lab20.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\Уник\Лабы\Лабы КПО\Lab20\Lab20\Lexer.h(13,16): warning C4091: static : пропускается слева от "Lexer::Flags", когда ни одна переменная не объявлена
+
+    Предупреждений: 1
+    Ошибок: 0
+
+Прошло времени 00:00:00.85

@@ -1,0 +1,96 @@
+Microsoft (R) Macro Assembler (x64) Version 14.44.35220.0   11/15/25 15:18:48
+SE_asm2.asm						     Page 1 - 1
+
+
+				.586
+SE_asm2.asm(1) : error A2008:syntax error : .
+				.MODEL FLAT,STDCALL
+SE_asm2.asm(2) : error A2008:syntax error : .
+				includelib kernel32.lib
+				includelib user32.lib
+				ExitProcess PROTO :DWORD
+				MessageBoxA PROTO :DWORD, :DWORD, :DWORD, :DWORD
+
+				.STACK 4096
+SE_asm2.asm(8) : error A2008:syntax error : .
+
+ 00000000			.CONST
+
+ 00000000			.DATA
+ = 00000000			MB_OK	EQU 0
+ 00000000 CC EE FF 20 E2	STR1	DB"Моя вторая программа",0
+	   F2 EE F0 E0 FF
+	   20 EF F0 EE E3
+	   F0 E0 EC EC E0
+	   00
+ 00000015 D0 E5 E7 F3 EB	STR2	DB"Результат вычисления = 0",0
+	   FC F2 E0 F2 20
+	   E2 FB F7 E8 F1
+	   EB E5 ED E8 FF
+	   20 3D 20 30 00
+ 0000002E 00000000		HW		DD 0
+ 00000032 00000001		N1		DD 1
+ 00000036 00000005		N2		DD 5
+ 0000003A 00000000		Result	dd 0
+
+
+ 00000000			.CODE
+ 00000000			main PROC
+ 00000000			START:
+ 00000000  8B 05 00000032 R			mov	eax, N1
+ 00000006  03 05 00000036 R			add	eax, N2
+ 0000000C  04 30				add al, '0'
+ 0000000E  88 05 0000002A R			mov [STR2+21],al	
+						
+ 00000014  6A 00				Push	MB_OK
+						PUSH	OFFSET STR1
+SE_asm2.asm(31) : error A2070:invalid instruction operands
+						PUSH	OFFSET STR2
+SE_asm2.asm(32) : error A2070:invalid instruction operands
+ 00000016  6A 00				PUSH	0
+ 00000018  E8 00000000 E			CALL	MessageBoxA
+
+ 0000001D  6A 00			push 0
+ 0000001F  E8 00000000 E		call ExitProcess
+ 00000024			main ENDP
+
+				end main
+SE_asm2.asm(40) : error A2008:syntax error : main
+SE_asm2.asm(40) : error A2088:END directive required at end of file
+Microsoft (R) Macro Assembler (x64) Version 14.44.35220.0   11/15/25 15:18:48
+SE_asm2.asm						     Symbols 2 - 1
+
+
+
+
+Segments:
+
+                N a m e                  Length   Align   Class
+
+CONST  . . . . . . . . . . . . .	 00000000 16	  'CONST'	 ReadOnly
+
+
+Procedures, parameters, and locals:
+
+                N a m e                 Type     Value    Attr
+
+ExitProcess  . . . . . . . . . .	P 	 00000000 Length= 00000000 External
+MessageBoxA  . . . . . . . . . .	P 	 00000000 Length= 00000000 External
+main . . . . . . . . . . . . . .	P 	 00000000 _TEXT	Length= 00000024 Public
+  START  . . . . . . . . . . . .	L 	 00000000 _TEXT	
+
+
+Symbols:
+
+                N a m e                 Type     Value    Attr
+
+HW . . . . . . . . . . . . . . .	DWord	 0000002E _DATA	
+MB_OK  . . . . . . . . . . . . .	Number	 00000000h   
+N1 . . . . . . . . . . . . . . .	DWord	 00000032 _DATA	
+N2 . . . . . . . . . . . . . . .	DWord	 00000036 _DATA	
+Result . . . . . . . . . . . . .	DWord	 0000003A _DATA	
+STR1 . . . . . . . . . . . . . .	Byte	 00000000 _DATA	
+STR2 . . . . . . . . . . . . . .	Byte	 00000015 _DATA	
+
+	   0 Warnings
+	   7 Errors

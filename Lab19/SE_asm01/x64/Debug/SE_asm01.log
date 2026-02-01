@@ -1,0 +1,16 @@
+﻿Сборка начата 01.12.2025 17:14:12.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01\SE_asm01.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "x64\Debug\SE_asm01.tlog\unsuccessfulbuild".
+       FinalizeBuildStatus:
+         Файл "x64\Debug\SE_asm01.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\SE_asm01.tlog\SE_asm01.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01\SE_asm01.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.01

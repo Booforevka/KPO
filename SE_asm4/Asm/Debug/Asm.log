@@ -1,0 +1,23 @@
+﻿Сборка начата 24.11.2025 13:54:46.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_asm4\Asm\Asm.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "Debug\Asm.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling ..\Deserializer\SE_asm4.asm...
+         cmd.exe /C "C:\Users\Pudding\AppData\Local\Temp\tmp362807d3936d4747a833bcfd4014c536.cmd"
+         ml.exe /c /nologo /Zi /Fo"Debug\SE_asm4.obj" /W3 /errorReport:prompt  /Ta..\Deserializer\SE_asm4.asm
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\SE_asm4\Debug\Asm.exe" /INCREMENTAL /ILK:"Debug\Asm.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\SE_asm4\Debug\Asm.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\SE_asm4\Debug\Asm.lib" /MACHINE:X86 Debug\SE_asm4.obj
+         Asm.vcxproj -> D:\Уник\Лабы\Лабы КПО\SE_asm4\Debug\Asm.exe
+       FinalizeBuildStatus:
+         Файл "Debug\Asm.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\Asm.tlog\Asm.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_asm4\Asm\Asm.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.35

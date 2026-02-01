@@ -1,0 +1,53 @@
+﻿Сборка начата 01.12.2025 17:18:30.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01b\SE_asm01b.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+         Создание каталога "x64\Debug\SE_asm01b.tlog\".
+       InitializeBuildStatus:
+         Создание "x64\Debug\SE_asm01b.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\SE_asm01b.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling SE_asm01b.asm...
+         cmd.exe /C "C:\Users\Pudding\AppData\Local\Temp\tmpb5b32ce5f7794b518722df5186493a4a.cmd"
+         ml64.exe /c /nologo /Zi /Fo"x64\Debug\SE_asm01b.obj" /W3 /errorReport:prompt  /TaSE_asm01b.asm
+     1>SE_asm01b.asm(1): error A2008: syntax error : .
+     1>SE_asm01b.asm(2): error A2008: syntax error : .
+     1>SE_asm01b.asm(12): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(14): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(15): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(40): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(41): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(42): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(52): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(54): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(55): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(80): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(81): error A2070: invalid instruction operands
+     1>SE_asm01b.asm(82): error A2070: invalid instruction operands
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\SE_asm01b.obj" /W3 /errorReport:prompt  /TaSE_asm01b.asm" с кодом "1".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01b\SE_asm01b.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01b\SE_asm01b.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект _MASM) -> 
+         SE_asm01b.asm(1): error A2008: syntax error : .
+         SE_asm01b.asm(2): error A2008: syntax error : .
+         SE_asm01b.asm(12): error A2070: invalid instruction operands
+         SE_asm01b.asm(14): error A2070: invalid instruction operands
+         SE_asm01b.asm(15): error A2070: invalid instruction operands
+         SE_asm01b.asm(40): error A2070: invalid instruction operands
+         SE_asm01b.asm(41): error A2070: invalid instruction operands
+         SE_asm01b.asm(42): error A2070: invalid instruction operands
+         SE_asm01b.asm(52): error A2070: invalid instruction operands
+         SE_asm01b.asm(54): error A2070: invalid instruction operands
+         SE_asm01b.asm(55): error A2070: invalid instruction operands
+         SE_asm01b.asm(80): error A2070: invalid instruction operands
+         SE_asm01b.asm(81): error A2070: invalid instruction operands
+         SE_asm01b.asm(82): error A2070: invalid instruction operands
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\SE_asm01b.obj" /W3 /errorReport:prompt  /TaSE_asm01b.asm" с кодом "1".
+
+    Предупреждений: 0
+    Ошибок: 15
+
+Прошло времени 00:00:00.23

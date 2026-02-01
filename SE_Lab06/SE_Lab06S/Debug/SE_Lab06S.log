@@ -1,0 +1,28 @@
+﻿Сборка начата 12.05.2025 11:02:22.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06S\SE_Lab06S.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\SE_Lab06S.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\SE_Lab06S.tlog\unsuccessfulbuild".
+     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06S\SE_Lab06S.vcxproj" (1) выполняет сборку "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06\SE_Lab06.vcxproj" (2:3) в узле 2 (целевые объекты GetProjectInfoForReference).
+     2>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+     2>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06\SE_Lab06.vcxproj" завершена (целевые объекты GetProjectInfoForReference).
+     1>ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\CL.exe /c /I"D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06" /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Debug\\" /Fd"Debug\vc143.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt SE_Lab06S.cpp
+         SE_Lab06S.cpp
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\SE_Lab06\Debug\SE_Lab06S.exe" /INCREMENTAL /ILK:"Debug\SE_Lab06S.ilk" /NOLOGO /LIBPATH:"D:\Уник\Лабы\Лабы КПО\SE_Lab06\Debug" kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\SE_Lab06\Debug\SE_Lab06S.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\SE_Lab06\Debug\SE_Lab06S.lib" /MACHINE:X86 Debug\SE_Lab06S.obj
+         "D:\Уник\Лабы\Лабы КПО\SE_Lab06\Debug\SE_Lab06L.lib"
+         SE_Lab06S.vcxproj -> D:\Уник\Лабы\Лабы КПО\SE_Lab06\Debug\SE_Lab06S.exe
+       FinalizeBuildStatus:
+         Файл "Debug\SE_Lab06S.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\SE_Lab06S.tlog\SE_Lab06S.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06S\SE_Lab06S.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.86

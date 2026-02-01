@@ -1,0 +1,2 @@
+ml /c SE_asm2.asm
+link /subsystem:windows SE_asm2.obj

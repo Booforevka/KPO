@@ -1,0 +1,33 @@
+﻿Сборка начата 24.11.2025 13:46:39.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_asm4\Asm\Asm.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "x64\Debug\Asm.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling ..\Deserializer\SE_asm4.asm...
+         cmd.exe /C "C:\Users\Pudding\AppData\Local\Temp\tmpbd85aa6873674c72bee25ac7df0c8dd2.cmd"
+         ml64.exe /c /nologo /Zi /Fo"x64\Debug\SE_asm4.obj" /W3 /errorReport:prompt  /Ta..\Deserializer\SE_asm4.asm
+     1>..\Deserializer\SE_asm4.asm(2): error A2008: syntax error : .
+     1>..\Deserializer\SE_asm4.asm(3): error A2008: syntax error : .
+     1>..\Deserializer\SE_asm4.asm(11): error A2008: syntax error : .
+     1>..\Deserializer\SE_asm4.asm(30): error A2008: syntax error : main
+     1>..\Deserializer\SE_asm4.asm(30): error A2088: END directive required at end of file
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\SE_asm4.obj" /W3 /errorReport:prompt  /Ta..\Deserializer\SE_asm4.asm" с кодом "1".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_asm4\Asm\Asm.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "D:\Уник\Лабы\Лабы КПО\SE_asm4\Asm\Asm.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект _MASM) -> 
+         ..\Deserializer\SE_asm4.asm(2): error A2008: syntax error : .
+         ..\Deserializer\SE_asm4.asm(3): error A2008: syntax error : .
+         ..\Deserializer\SE_asm4.asm(11): error A2008: syntax error : .
+         ..\Deserializer\SE_asm4.asm(30): error A2008: syntax error : main
+         ..\Deserializer\SE_asm4.asm(30): error A2088: END directive required at end of file
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\SE_asm4.obj" /W3 /errorReport:prompt  /Ta..\Deserializer\SE_asm4.asm" с кодом "1".
+
+    Предупреждений: 0
+    Ошибок: 6
+
+Прошло времени 00:00:00.24

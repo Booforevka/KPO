@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|solutionrelative:SE_Lab05\\stdafx.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\Dictionary.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|solutionrelative:SE_Lab05\\Dictionary.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\SE_Lab05.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|solutionrelative:SE_Lab05\\SE_Lab05.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\Dictionary.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{071EC87B-7A04-4F0E-9B71-B88A91AFA17E}|SE_Lab05\\SE_Lab05.vcxproj|solutionrelative:SE_Lab05\\Dictionary.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dictionary.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\Dictionary.cpp",
+              "RelativeDocumentMoniker": "SE_Lab05\\Dictionary.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\Dictionary.cpp",
+              "RelativeToolTip": "SE_Lab05\\Dictionary.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-31T09:03:36.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "stdafx.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\stdafx.h",
+              "RelativeDocumentMoniker": "SE_Lab05\\stdafx.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\stdafx.h",
+              "RelativeToolTip": "SE_Lab05\\stdafx.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-31T09:17:03.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dictionary.h",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\Dictionary.h",
+              "RelativeDocumentMoniker": "SE_Lab05\\Dictionary.h",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\Dictionary.h",
+              "RelativeToolTip": "SE_Lab05\\Dictionary.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-31T09:03:44.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SE_Lab05.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\SE_Lab05.cpp",
+              "RelativeDocumentMoniker": "SE_Lab05\\SE_Lab05.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_Lab05\\SE_Lab05\\SE_Lab05.cpp",
+              "RelativeToolTip": "SE_Lab05\\SE_Lab05.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-31T09:00:31.995Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

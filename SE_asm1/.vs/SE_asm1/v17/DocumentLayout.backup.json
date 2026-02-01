@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_asm1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E573C0-BD03-4976-9FFC-D655B26EE164}|SE_asm1\\SE_asm1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_asm1\\SE_asm1\\LP_asm.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B5E573C0-BD03-4976-9FFC-D655B26EE164}|SE_asm1\\SE_asm1.vcxproj|solutionrelative:SE_asm1\\LP_asm.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5E573C0-BD03-4976-9FFC-D655B26EE164}|SE_asm1\\SE_asm1.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_asm1\\SE_asm1\\Debug\\LP_asm.lst||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B5E573C0-BD03-4976-9FFC-D655B26EE164}|SE_asm1\\SE_asm1.vcxproj|solutionrelative:SE_asm1\\Debug\\LP_asm.lst||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LP_asm.asm",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_asm1\\SE_asm1\\LP_asm.asm",
+              "RelativeDocumentMoniker": "SE_asm1\\LP_asm.asm",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_asm1\\SE_asm1\\LP_asm.asm",
+              "RelativeToolTip": "SE_asm1\\LP_asm.asm",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAALUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-17T13:31:26.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LP_asm.lst",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_asm1\\SE_asm1\\Debug\\LP_asm.lst",
+              "RelativeDocumentMoniker": "SE_asm1\\Debug\\LP_asm.lst",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041B\u0430\u0431\u044B \u041A\u041F\u041E\\SE_asm1\\SE_asm1\\Debug\\LP_asm.lst",
+              "RelativeToolTip": "SE_asm1\\Debug\\LP_asm.lst",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-17T13:34:35.11Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+﻿Сборка начата 14.11.2025 12:11:18.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_asm1\SE_asm1\SE_asm1.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "x64\Debug\SE_asm1.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling LP_asm.asm...
+         cmd.exe /C "C:\Users\Pudding\AppData\Local\Temp\tmp54f45ebe8d894c4a914baa4edb7a2ee7.cmd"
+         ml64.exe /c /nologo /Zi /Fo"x64\Debug\LP_asm.obj" /Fl"x64\Debug\\" /W3 /errorReport:prompt  /TaLP_asm.asm
+     1>LP_asm.asm(1): error A2008: syntax error : .
+     1>LP_asm.asm(2): error A2008: syntax error : .
+     1>LP_asm.asm(3): error A2008: syntax error : .
+     1>LP_asm.asm(4): error A2008: syntax error : .
+     1>LP_asm.asm(8): error A2008: syntax error : .
+     1>LP_asm.asm(16): error A2008: syntax error : HW
+     1>LP_asm.asm(22): error A2070: invalid instruction operands
+     1>LP_asm.asm(23): error A2070: invalid instruction operands
+     1>LP_asm.asm(31): error A2008: syntax error : main
+     1>LP_asm.asm(24): error A2006: undefined symbol : HW
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\LP_asm.obj" /Fl"x64\Debug\\" /W3 /errorReport:prompt  /TaLP_asm.asm" с кодом "1".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_asm1\SE_asm1\SE_asm1.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "D:\Уник\Лабы\Лабы КПО\SE_asm1\SE_asm1\SE_asm1.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект _MASM) -> 
+         LP_asm.asm(1): error A2008: syntax error : .
+         LP_asm.asm(2): error A2008: syntax error : .
+         LP_asm.asm(3): error A2008: syntax error : .
+         LP_asm.asm(4): error A2008: syntax error : .
+         LP_asm.asm(8): error A2008: syntax error : .
+         LP_asm.asm(16): error A2008: syntax error : HW
+         LP_asm.asm(22): error A2070: invalid instruction operands
+         LP_asm.asm(23): error A2070: invalid instruction operands
+         LP_asm.asm(31): error A2008: syntax error : main
+         LP_asm.asm(24): error A2006: undefined symbol : HW
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: выход из команды "ml64.exe /c /nologo /Zi /Fo"x64\Debug\LP_asm.obj" /Fl"x64\Debug\\" /W3 /errorReport:prompt  /TaLP_asm.asm" с кодом "1".
+
+    Предупреждений: 0
+    Ошибок: 11
+
+Прошло времени 00:00:00.20

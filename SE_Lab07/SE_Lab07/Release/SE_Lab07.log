@@ -1,0 +1,31 @@
+﻿Сборка начата 12.05.2025 11:45:39.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_Lab07\SE_Lab07\SE_Lab07.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+         Создание каталога "D:\Уник\Лабы\Лабы КПО\SE_Lab07\Release\".
+         Создание каталога "Release\SE_Lab07.tlog\".
+       InitializeBuildStatus:
+         Создание "Release\SE_Lab07.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Release\SE_Lab07.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:column /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /MD /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"Release\\" /Fd"Release\vc143.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt Call.cpp SE_Lab07.cpp
+         Call.cpp
+         SE_Lab07.cpp
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\SE_Lab07\Release\SE_Lab07.exe" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\SE_Lab07\Release\SE_Lab07.pdb" /SUBSYSTEM:CONSOLE /OPT:REF /OPT:ICF /LTCG:incremental /LTCGOUT:"Release\SE_Lab07.iobj" /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\SE_Lab07\Release\SE_Lab07.lib" /MACHINE:X86 /SAFESEH Release\Call.obj
+         Release\SE_Lab07.obj
+         Создание кода
+         Previous IPDB not found, fall back to full compilation.
+         All 14 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+         Создание кода завершено
+         SE_Lab07.vcxproj -> D:\Уник\Лабы\Лабы КПО\SE_Lab07\Release\SE_Lab07.exe
+       FinalizeBuildStatus:
+         Файл "Release\SE_Lab07.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Release\SE_Lab07.tlog\SE_Lab07.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_Lab07\SE_Lab07\SE_Lab07.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:01.39

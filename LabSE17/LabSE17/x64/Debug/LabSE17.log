@@ -1,0 +1,45 @@
+﻿Сборка начата 11.11.2025 10:51:16.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\LabSE17\LabSE17\LabSE17.vcxproj" в узле 2 (целевые объекты Build).
+     1>C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (LabSE17_1.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+     1>InitializeBuildStatus:
+         Создание "x64\Debug\LabSE17.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "x64\Debug\LabSE17.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"x64\Debug\\" /Fd"x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt Lexer.cpp
+         Lexer.cpp
+     1>D:\Уник\Лабы\Лабы КПО\LabSE17\LabSE17\IT.h(34,35): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+         (компиляция исходного файла "Lexer.cpp")
+         
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\LabSE17\x64\Debug\LabSE17.exe" /INCREMENTAL /ILK:"x64\Debug\LabSE17.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\LabSE17\x64\Debug\LabSE17.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\LabSE17\x64\Debug\LabSE17.lib" /MACHINE:X64 x64\Debug\Error.obj
+         x64\Debug\FST.obj
+         x64\Debug\In.obj
+         x64\Debug\IT.obj
+         x64\Debug\Lexer.obj
+         x64\Debug\Log.obj
+         x64\Debug\LT.obj
+         x64\Debug\Out.obj
+         x64\Debug\Parm.obj
+         x64\Debug\SE_Lab17.obj
+         LabSE17.vcxproj -> D:\Уник\Лабы\Лабы КПО\LabSE17\x64\Debug\LabSE17.exe
+       FinalizeBuildStatus:
+         Файл "x64\Debug\LabSE17.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "x64\Debug\LabSE17.tlog\LabSE17.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\LabSE17\LabSE17\LabSE17.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+
+       "D:\Уник\Лабы\Лабы КПО\LabSE17\LabSE17\LabSE17.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект PrepareForBuild) -> 
+         C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (LabSE17_1.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+
+
+       "D:\Уник\Лабы\Лабы КПО\LabSE17\LabSE17\LabSE17.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\Уник\Лабы\Лабы КПО\LabSE17\LabSE17\IT.h(34,35): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+
+    Предупреждений: 2
+    Ошибок: 0
+
+Прошло времени 00:00:00.75

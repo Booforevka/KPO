@@ -1,0 +1,23 @@
+﻿Сборка начата 14.04.2025 10:32:18.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06S\SE_Lab06S.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "x64\Debug\SE_Lab06S.tlog\unsuccessfulbuild".
+       ClCompile:
+         Для всех выходных данных обновления не требуется.
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\bin\HostX64\x64\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\SE_Lab06\x64\Debug\SE_Lab06S.exe" /INCREMENTAL /ILK:"x64\Debug\SE_Lab06S.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\SE_Lab06\x64\Debug\SE_Lab06S.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\SE_Lab06\x64\Debug\SE_Lab06S.lib" /MACHINE:X64 D:\\Уник\\Лабы\\Лабы КПО\\SE_Lab06\\x64\\SE_Lab06L.lib x64\Debug\SE_Lab06S.obj
+     1>LINK : fatal error LNK1104: не удается открыть файл "D:\\Уник\\Лабы\\Лабы.obj"
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06S\SE_Lab06S.vcxproj" завершена (целевые объекты Build) с ошибкой.
+
+Ошибка сборки.
+
+       "D:\Уник\Лабы\Лабы КПО\SE_Lab06\SE_Lab06S\SE_Lab06S.vcxproj" (целевой объект Build ) (1) ->
+       (Целевой объект Link) -> 
+         LINK : fatal error LNK1104: не удается открыть файл "D:\\Уник\\Лабы\\Лабы.obj"
+
+    Предупреждений: 0
+    Ошибок: 1
+
+Прошло времени 00:00:00.09

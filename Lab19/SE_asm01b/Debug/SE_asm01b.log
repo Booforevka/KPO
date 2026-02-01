@@ -1,0 +1,29 @@
+﻿Сборка начата 08.12.2025 16:37:49.
+Уровень детализации журнала: Normal.     1>Проект "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01b\SE_asm01b.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\SE_asm01b.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\SE_asm01b.tlog\unsuccessfulbuild".
+       _MASM:
+         Assembling SE_asm01b.asm...
+         cmd.exe /C "C:\Users\Pudding\AppData\Local\Temp\tmp8364307bd32b48ecbb3b61ff170ea2c3.cmd"
+         ml.exe /c /nologo /Zi /Fo"Debug\SE_asm01b.obj" /W3 /errorReport:prompt  /TaSE_asm01b.asm
+     1>Проект "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01b\SE_asm01b.vcxproj" (1) выполняет сборку "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01a\SE_asm01a.vcxproj" (2:3) в узле 2 (целевые объекты GetProjectInfoForReference).
+     2>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+     2>Сборка проекта "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01a\SE_asm01a.vcxproj" завершена (целевые объекты GetProjectInfoForReference).
+     1>Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\Уник\Лабы\Лабы КПО\Lab19\Debug\SE_asm01b.exe" /INCREMENTAL /ILK:"Debug\SE_asm01b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\Уник\Лабы\Лабы КПО\Lab19\Debug\SE_asm01b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\Уник\Лабы\Лабы КПО\Lab19\Debug\SE_asm01b.lib" /MACHINE:X86 "D:\Уник\Лабы\Лабы КПО\Lab19\Debug\SE_asm01a.lib"
+         Debug\SE_asm01b.obj
+         SE_asm01b.vcxproj -> D:\Уник\Лабы\Лабы КПО\Lab19\Debug\SE_asm01b.exe
+       FinalizeBuildStatus:
+         Файл "Debug\SE_asm01b.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\SE_asm01b.tlog\SE_asm01b.lastbuildstate".
+     1>Сборка проекта "D:\Уник\Лабы\Лабы КПО\Lab19\SE_asm01b\SE_asm01b.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:01.46
